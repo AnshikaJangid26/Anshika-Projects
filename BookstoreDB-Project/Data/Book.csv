@@ -1,0 +1,11 @@
+BookID,Title,AuthorID,Genre,Price (RS.),Publisher,Stock
+B001,Harry Potter and the Philosopher's Stone,A001,Fantasy,599,Bloomsbury,20
+B002,A Game of Thrones,A002,Fantasy,699,Bantam Books,15
+B003,Murder on the Orient Express,A003,Mystery,499,Collins Crime Club,10
+B004,The Shining,A004,Horror,650,Doubleday,8
+B005,The Da Vinci Code,A005,Thriller,550,Doubleday,12
+B006,Pride and Prejudice,A006,Romance,350,T. Egerton,6
+B007,The Hobbit,A007,Fantasy,450,George Allen & Unwin,18
+B008,The Alchemist,A008,Inspirational,400,HarperTorch,14
+B009,Kafka on the Shore,A009,Magical Realism,600,Shinchosha,7
+B010,2 States,A010,Contemporary Fiction,300,Rupa Publications,5
